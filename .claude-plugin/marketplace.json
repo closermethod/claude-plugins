@@ -1,0 +1,15 @@
+{
+  "name": "closer-method",
+  "description": "Claude plugins from The Closer Method: skills written by an enterprise seller.",
+  "owner": {
+    "name": "Elisabeth Hitz",
+    "url": "https://closermethod.com"
+  },
+  "plugins": [
+    {
+      "name": "closer-method-sales",
+      "source": "./plugins/closer-method-sales",
+      "description": "Six sales skills from an enterprise seller: qualify a deal with MEDDIC, read buying signals and tech stacks, write the next message in a live deal, keep cold outreach deliverable, and draft security questionnaire and RFP answers."
+    }
+  ]
+}

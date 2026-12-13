@@ -1,0 +1,13 @@
+{
+  "name": "closer-method-sales",
+  "displayName": "Closer Method Sales",
+  "version": "1.0.0",
+  "description": "Six sales skills from an enterprise seller: qualify a deal with MEDDIC, read buying signals and tech stacks, write the next message in a live deal, keep cold outreach deliverable, and draft security questionnaire and RFP answers.",
+  "author": {
+    "name": "Elisabeth Hitz",
+    "url": "https://closermethod.com"
+  },
+  "license": "MIT",
+  "homepage": "https://closermethod.com/plugins/",
+  "repository": "https://github.com/closermethod/claude-plugins"
+}
