@@ -8,7 +8,7 @@ Implications, common pains and whether to replace or complement, for thirteen co
 
 ### Implications
 
-- Sophisticated sales operation; revenue is owned by a VP/CRO
+- Advanced sales operation; revenue is owned by a VP/CRO
 - Has RevOps team / admin (1+ FTE)
 - Procurement involvement on $50K+ deals
 - Legacy data integrations (multi-year custom dev work)

@@ -168,10 +168,10 @@ Each pillar with its definition, discovery questions and the signals that show i
 
 ### Completion signals
 
-- Competitive landscape mapped
+- Competitors mapped
 - Win-themes vs each competitor articulated
 - Champion willing to defend us privately
-- **Score high:** Competitive landscape clear; champion advocates for us
+- **Score high:** Competitive position clear; champion advocates for us
 - **Score medium:** Some competitive intel
 - **Score low:** Unknown competition
 

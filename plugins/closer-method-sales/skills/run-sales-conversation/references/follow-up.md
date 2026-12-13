@@ -23,7 +23,7 @@ Day-by-day follow-ups for four situations.
 - **Timing:** 5 days - MOST IMPORTANT
 - **Template:** Had a thought for your [product/campaign]: [specific idea]. Want me to build that into Option B?
 - **Psychology:** Adds value, shows you're thinking about their business. This reopens 30-40% of dead conversations.
-- **Note:** This is your highest-leverage message. Spend time making the idea specific.
+- **Note:** This is the message that matters most. Spend time making the idea specific.
 
 ### Day 7
 

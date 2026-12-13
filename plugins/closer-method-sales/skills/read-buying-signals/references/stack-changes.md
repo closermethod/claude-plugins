@@ -6,7 +6,7 @@ What an added or removed tool means for the buying window.
 
 - **Signal strength:** High (negative)
 - **Interpretation:** Just signed with a competitor. Window is closed for 12-36 months unless contract renewal nears OR implementation fails.
-- **Outreach timing:** Re-engage 90-120 days before their typical contract renewal (annual: month 9-10; multi-year: ~6 months prior to end)
+- **Outreach timing:** Re-engage 90-120 days before their typical contract renewal (annual: month 9-10; multi-year: ~6 months before the end)
 - **Pitch angle:** Switch-cost reduction, migration playbook, gotchas of incumbent
 
 ### Common pitfalls

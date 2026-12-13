@@ -37,7 +37,7 @@ Buyer psychology, communication style, what works and what kills a deal, per mar
 
 - Warmth and genuine personality
 - Shared connections (always mention mutual contacts)
-- Local references, show you know the Irish tech ecosystem
+- Local references, show you know the Irish tech scene
 - Moving at their pace, not yours
 - Meeting for coffee/pints when possible
 

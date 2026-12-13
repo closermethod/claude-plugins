@@ -20,7 +20,7 @@ What a new market, vertical or product means for needs and timing.
 - **Signal strength:** Medium-High
 - **Interpretation:** Moving into new industry vertical. New compliance requirements, vertical-specific case studies needed. New buyer personas.
 - **Outreach timing:** 30-90 days
-- **Pitch angle:** Vertical-specific compliance, industry case studies, partner ecosystem in new vertical
+- **Pitch angle:** Vertical-specific compliance, industry case studies, partners in the new vertical
 
 ### Common pitfalls
 
